@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilory", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: salmon;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+h1{
+    color: #fff;
+}
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #fff;
+  width: 400px;
+  height: 450px;
+  border-radius: 10px;
+  position: relative;
+  margin: 15px 20px;
+  overflow: hidden;
+}
+
+.container {
+  width: 300px;
+  height: 350px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.container img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+.container img:hover {
+  cursor: pointer;
+}
+.container i {
+  position: absolute;
+  transform: translate(-50%, -50%) scale(0);
+  font-size: 70px;
+  color: #fff;
+  opacity: 0;
+  top: 50%;
+  left: 50%;
+  transition: all ease 0.2s;
+}
+.icon-div {
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+  margin-top: 15px;
+}
+
+.main .icons {
+  font-size: 35px;
+}
+
+.main .icons:hover {
+  cursor: pointer;
+}
+
+#savei {
+  font-size: 35px;
+}
+
+#savei:hover {
+  cursor: pointer;
+}
